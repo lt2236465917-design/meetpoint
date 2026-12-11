@@ -34,18 +34,13 @@
   </a>
 </p>
 
-<table>
-  <tr>
-    <td align="center" width="68%">
-      <img src="./docs/images/create-desktop.png" alt="meetpoint 创建见面计划界面" width="100%" /><br />
-      <sub>创建跨城见面计划（30 秒填写计划名称、到达日期与参与人数）</sub>
-    </td>
-    <td align="center" width="32%">
-      <img src="./docs/images/home-mobile.png" alt="meetpoint 移动端浏览器自适应界面" width="240" /><br />
-      <sub>手机浏览器自适应体验（免安装直接访问）</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.meetpoint.space/create">
+    <img src="./docs/images/create-desktop.png" alt="meetpoint 创建见面计划界面" width="100%" />
+  </a>
+  <br />
+  <sub>创建跨城见面计划（30 秒填写计划名称、到达日期与参与人数）</sub>
+</p>
 
 ---
 
